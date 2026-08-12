@@ -82,14 +82,15 @@ export default function HomePage() {
       >
         <div className="max-w-[900px] mx-auto space-y-10">
 
-          {/* Notice 2: Price revision */}
+          {/* Notice 2: Obon schedule */}
           <div className="text-white text-center px-5 py-6 bg-black/30">
-            <h2 className="text-lg font-bold mb-3">[料金改正のお知らせ]</h2>
+            <h2 className="text-lg font-bold mb-3">令和8年<br />お盆期間中の営業時間、お休みのお知らせ</h2>
             <p className="text-base leading-relaxed">
-              謹啓　いつも一方ならぬお引き立てにあずかり、厚く御礼申し上げます。<br />
-              さて、誠に心苦しいお知らせでは有りますが、ご承知のように材料等の上昇により、どうしても採算が合わなくなりました。<br />
-              つきましては、誠に不本意ながら、理容カットメニューを８月１日より200円〜300円UPさせていただきます。<br /><br />
-              今後もより一層のサービスレベルの向上に取り組み、さらなる誠心誠意でお客様にご満足していただけるよう頑張ってまいりますので、ご了承くださいますよう、よろしくお願いします。<br />
+              8月12日(水)15時まで<br />
+              　　13日(木)15時まで<br />
+              　　14日(金)・15日(土)お休み<br /><br />
+              16日(日)通常営業<br /><br />
+              よろしくお願いします。<br />
               　　　　リィヴィ
             </p>
           </div>
